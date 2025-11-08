@@ -154,6 +154,7 @@
         "extIcon": "https://raw.githubusercontent.com/Mic-M/ioBroker.windows-control/master/admin/windows-control.png",
         "readme": "https://github.com/Mic-M/ioBroker.windows-control/blob/master/README.md",
         "loglevel": "info",
+        "tier": 2,
         "mode": "daemon",
         "type": "hardware",
         "compact": true,
